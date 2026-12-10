@@ -1,28 +1,29 @@
 # Majd Rezik
 
-**DevOps Engineer | Software Architect | Entrepreneur**
+**DevSecOps Engineer | Software Architect | Entrepreneur**
 
-I build and run the infrastructure that ships software: cloud platforms, Kubernetes, CI/CD pipelines and the security around them. I came to DevOps from full stack development and entrepreneurship, so I tend to look at the whole system, from a single line of code to the pipeline and the cloud account it lands in, and at what it means for the business.
+I build and secure the infrastructure that ships software: cloud platforms, Kubernetes and CI/CD pipelines, with security built into each step instead of added at the end. I came to DevSecOps from full stack development and entrepreneurship, so I tend to look at the whole system, from a single line of code to the pipeline and the cloud account it lands in, and at what it means for the business.
 
 ```yaml
 # ~/profile.yaml
 name: Majd Rezik
-role: DevOps Engineer | Software Architect | Entrepreneur
+role: DevSecOps Engineer | Software Architect | Entrepreneur
 location: Israel
 education: B.Sc Software Engineering
 focus:
   - Cloud infrastructure (AWS, Azure)
   - Kubernetes and containers
-  - CI/CD (TeamCity, GitHub Actions)
+  - CI/CD (TeamCity, GitLab CI, GitHub Actions)
   - Infrastructure as Code (Terraform, AWS CDK, Ansible)
-  - DevSecOps and AI infrastructure
+  - DevSecOps: pipeline security, supply chain, CVE response
+  - AI infrastructure
 writing: https://majdrezik.com/blogs/
 freelance: available
 ```
 
 ### Stack
 
-[![Cloud and platform](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,githubactions,linux,bash,nginx,prometheus,grafana)](https://majdrezik.com/#skills)
+[![Cloud and platform](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,gitlab,githubactions,linux,bash,nginx,prometheus,grafana)](https://majdrezik.com/#skills)
 
 [![Languages](https://skillicons.dev/icons?i=py,nodejs,java,js,react,mysql,git)](https://majdrezik.com/#skills)
 
