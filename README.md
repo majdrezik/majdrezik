@@ -1,33 +1,50 @@
-## Hi There 👋 🍻
-### Nice To Meet You. I'm Majd! 😎   
-   • ***Im a DevOps Engineer*** ☁️ 💻 🚀 &nbsp; &nbsp; | &nbsp; &nbsp; ***Full Stack Developer*** 👨‍💻 &nbsp; &nbsp; | &nbsp; &nbsp; ***Entrepreneur*** 📊 📆 <br>
+# Majd Rezik
 
-## 💬 Lets Get in Touch! 💬
+**DevOps Engineer | Software Architect | Entrepreneur**
 
-###   📩 Gmail: majdrezik@gmail.com 
-###   🌐 Website: [majdrezik.com](https://majdrezik.com/)
+I build and run the infrastructure that ships software: cloud platforms, Kubernetes, CI/CD pipelines and the security around them. I came to DevOps from full stack development and entrepreneurship, so I tend to look at the whole system, from a single line of code to the pipeline and the cloud account it lands in, and at what it means for the business.
 
+```yaml
+# ~/profile.yaml
+name: Majd Rezik
+role: DevOps Engineer | Software Architect | Entrepreneur
+location: Israel
+education: B.Sc Software Engineering
+focus:
+  - Cloud infrastructure (AWS, Azure)
+  - Kubernetes and containers
+  - CI/CD (TeamCity, GitHub Actions)
+  - Infrastructure as Code (Terraform, AWS CDK, Ansible)
+  - DevSecOps and AI infrastructure
+writing: https://majdrezik.com/blogs/
+freelance: available
+```
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/majdrezik/)
-[![Stackoverflow](https://skillicons.dev/icons?i=stackoverflow)](https://stackoverflow.com/users/9124775/majd-rezik)
-[![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/majdrezik/?hl=en)
-<a href="https://www.facebook.com/majd.rezik.6">
-   <img src="https://user-images.githubusercontent.com/39953455/184093705-3c88b49c-64e6-4ec6-a1ad-e6ebcaa426e4.png" width="47" height="47">
-</a>
+### Stack
 
-#
+[![Cloud and platform](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,githubactions,linux,bash,nginx,prometheus,grafana)](https://majdrezik.com/#skills)
 
+[![Languages](https://skillicons.dev/icons?i=py,nodejs,java,js,react,mysql,git)](https://majdrezik.com/#skills)
 
+### What I write about
 
+Notes on DevOps, DevSecOps, cloud, Kubernetes and AI infrastructure on [majdrezik.com/blogs](https://majdrezik.com/blogs/), including short write-ups on CVEs that affect CI/CD and cloud tooling. Recent posts:
 
+<!-- BLOG-POST-LIST:START -->
+- [TeamCity build agents can be hijacked, patch CVE-2026-136858 now](https://majdrezik.com/blogs/teamcity-build-agents-can-be-hijacked-patch-cve-2026-136858-now.html)
+- [AI coding agents just exposed a new supply-chain problem](https://majdrezik.com/blogs/ai-coding-agents-just-exposed-a-new-supply-chain-problem.html)
+- [AI agents are starting to behave like untrusted network clients](https://majdrezik.com/blogs/ai-agents-are-starting-to-behave-like-untrusted-network-clients.html)
+- [Kubernetes is finally making rootless nodes practical](https://majdrezik.com/blogs/kubernetes-is-finally-making-rootless-nodes-practical.html)
+<!-- BLOG-POST-LIST:END -->
 
-[![My Skills](https://skillicons.dev/icons?i=aws,kubernetes,docker,linux,flask,py,git,github,jquery,spring,maven,java)](https://majdrezik.website)
+### Also
 
-[![My Skills](https://skillicons.dev/icons?i=html,js,css,mysql,nginx,netlify,heroku,ansible,bash,bootstrap,c,vscode)](https://majdrezik.website)
+- First place at UltraHack2020 (Tsofen) with [Zero-Aid](https://github.com/majdrezik/Zero-Aid), a smart ring for urgent medical help built in 72 hours.
+- Guest on radio interviews about cybersecurity, scams and how apps update without a download. [Listen here](https://majdrezik.com/#broadcasts).
 
-<a href="https://majdrezik.website">
-   <img src="https://user-images.githubusercontent.com/39953455/184638626-a87f7330-e7bd-4daf-80c4-2b129c1f4def.png" width="47" height="47">
-   <img src="https://user-images.githubusercontent.com/39953455/184640534-e1fc291b-e4ef-403d-bed4-aedc5b1ddd9f.svg" width="47" height="47">
-   <img src="https://user-images.githubusercontent.com/39953455/184639515-2df3b7ac-7070-47a4-95b8-52324a97b474.png" width="120" height="57">
+### Contact
 
-</a>
+[![Website](https://img.shields.io/badge/majdrezik.com-0d1117?style=flat&logo=gnubash&logoColor=3fb950)](https://majdrezik.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majdrezik/)
+[![Email](https://img.shields.io/badge/majdrezik@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:majdrezik@gmail.com)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/9124775/majd-rezik)
